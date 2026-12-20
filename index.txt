@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The System</title>
+<style>
+  body { margin: 0; background: #050B18; color: #E6F4FF; font-family: system-ui, sans-serif; line-height: 1.6; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px; }
+  .window { border: 1.5px solid #33C8FF; border-radius: 6px; padding: 24px; background: #0B1730; box-shadow: 0 0 24px rgba(51,200,255,.25); }
+  h1 { color: #33C8FF; letter-spacing: 4px; font-family: monospace; margin-top: 0; }
+  a { color: #33C8FF; }
+  .muted { color: #8AA4C8; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="window">
+    <h1>THE SYSTEM</h1>
+    <p>The System is a private fitness app for a small group of friends. It turns training into a game: players take five fitness assessments, pick a character to grow into, complete daily quests and compare progress with each other.</p>
+    <p>The app is not sold or offered to the public. Access needs an invite code from the group's admin.</p>
+    <p><a href="privacy.html">Privacy policy</a></p>
+    <p class="muted">Contact: humzawarsi41@gmail.com</p>
+  </div>
+</main>
+</body>
+</html>
